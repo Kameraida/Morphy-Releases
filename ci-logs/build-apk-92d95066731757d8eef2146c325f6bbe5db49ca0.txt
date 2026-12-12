@@ -1,0 +1,7 @@
+workflow: build-apk
+commit: 92d95066731757d8eef2146c325f6bbe5db49ca0
+status: cancelled
+run_id: 48982019273
+
+--- tail of build.log ---
+
