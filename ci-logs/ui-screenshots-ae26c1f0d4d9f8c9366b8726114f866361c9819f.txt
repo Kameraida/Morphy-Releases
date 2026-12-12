@@ -1,0 +1,70 @@
+workflow: ui-screenshots
+commit: ae26c1f0d4d9f8c9366b8726114f866361c9819f
+status: success
+run_id: 48988366981
+
+--- tail of screenshots.log ---
+Starting a Gradle Daemon (subsequent builds will be faster)
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest --tests com.example.UiScreenshotTest
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+
+> Task :app:processDebugGoogleServices
+File google-services.json is missing.
+The Google Services Plugin cannot function without it.
+Searched locations: /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/Debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/google-services.json
+
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:packageDebugResources
+> Task :app:javaPreCompileDebug
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:mapDebugSourceSetPaths
+> Task :app:processDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugAssets
+> Task :app:generateDebugRFile
+> Task :app:processDebugMainManifest
+> Task :app:kspDebugKotlin
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugUnitTestManifest
+> Task :app:mergeDebugResources
+> Task :app:compileDebugNavigationResources
+> Task :app:processDebugResources
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:generateDebugUnitTestConfig
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/IslandEventBus.kt:533:40 Unnecessary non-null assertion (!!) on a non-null receiver of type 'IslandActivity.NotificationAlert'.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/ControlDashboardScreen.kt:1425:29 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DotMatrixIcons.kt:61:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:345:22 Unnecessary safe call on a non-null receiver of type 'IslandActivity.NotificationAlert'.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:2940:25 Expression is unused.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:582:8 Annotation 'androidx.camera.core.ExperimentalGetImage' is not annotated with '@RequiresOptIn'. '@OptIn' has no effect.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2306:70 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2307:72 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2451:56 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/NotificationParser.kt:226:41 'static field MODE_BACKGROUND_ACTIVITY_START_ALLOWED: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/SystemUtils.kt:116:24 'fun unsafeCheckOpNoThrow(p0: String, p1: Int, p2: String): Int' is deprecated. Deprecated in Java.
+
+> Task :app:processDebugJavaRes
+> Task :app:compileDebugJavaWithJavac
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:testDebugUnitTest
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797087429498.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/Morphy-Source/Morphy-Source/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 2m 5s
+33 actionable tasks: 33 executed
+Configuration cache entry stored.
