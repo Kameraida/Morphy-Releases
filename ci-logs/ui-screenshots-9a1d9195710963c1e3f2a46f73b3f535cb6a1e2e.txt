@@ -1,0 +1,34 @@
+workflow: ui-screenshots
+commit: 9a1d9195710963c1e3f2a46f73b3f535cb6a1e2e
+status: cancelled
+run_id: 49107316142
+
+--- tail of screenshots.log ---
+Starting a Gradle Daemon (subsequent builds will be faster)
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest --tests com.example.UiScreenshotTest
+> Task :app:preBuild UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+
+> Task :app:processDebugGoogleServices
+File google-services.json is missing.
+The Google Services Plugin cannot function without it.
+Searched locations: /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/Debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/google-services.json
+
+> Task :app:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:javaPreCompileDebug
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:processDebugNavigationResources
+> Task :app:extractDeepLinksDebug
+> Task :app:checkDebugAarMetadata
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugAssets
+> Task :app:mergeDebugResources
+> Task :app:generateDebugRFile
+> Task :app:compileDebugNavigationResources
+> Task :app:processDebugMainManifest
