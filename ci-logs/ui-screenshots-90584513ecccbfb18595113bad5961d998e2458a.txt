@@ -1,0 +1,69 @@
+workflow: ui-screenshots
+commit: 90584513ecccbfb18595113bad5961d998e2458a
+status: failure
+run_id: 49106027800
+
+--- tail of screenshots.log ---
+Starting a Gradle Daemon (subsequent builds will be faster)
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest --tests com.example.UiScreenshotTest
+> Task :app:preBuild UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+
+> Task :app:processDebugGoogleServices
+File google-services.json is missing.
+The Google Services Plugin cannot function without it.
+Searched locations: /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/Debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/google-services.json
+
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:javaPreCompileDebug
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:processDebugNavigationResources
+> Task :app:parseDebugLocalResources
+> Task :app:checkDebugAarMetadata
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:generateDebugRFile
+> Task :app:mergeDebugResources
+> Task :app:compileDebugNavigationResources
+> Task :app:mergeDebugAssets
+> Task :app:processDebugMainManifest
+> Task :app:kspDebugKotlin
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugUnitTestManifest
+> Task :app:processDebugResources
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:generateDebugUnitTestConfig
+> Task :app:compileDebugKotlin
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:3703:13 'fun ColumnScope.AnimatedVisibility(visible: Boolean, modifier: Modifier = ..., enter: EnterTransition = ..., exit: ExitTransition = ..., label: String = ..., content: ComposableFunction1<AnimatedVisibilityScope, Unit>): Unit' cannot be called in this context with an implicit receiver. Use an explicit receiver if necessary.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:5338:21 No parameter with name 'animationSpec' found.
+
+> Task :app:compileDebugKotlin FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797162706225.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/Morphy-Source/Morphy-Source/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Kotlin compiler: DSL_SCOPE_VIOLATION
+       Kotlin compiler error
+         'fun ColumnScope.AnimatedVisibility(visible: Boolean, modifier: Modifier = ..., enter: EnterTransition = ..., exit: ExitTransition = ..., label: String = ..., content: ComposableFunction1<AnimatedVisibilityScope, Unit>): Unit' cannot be called in this context with an implicit receiver. Use an explicit receiver if necessary.
+         Location: /home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt line 3703
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 52s
+25 actionable tasks: 25 executed
+Configuration cache entry stored.
