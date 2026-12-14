@@ -1,0 +1,73 @@
+workflow: ui-screenshots
+commit: 04b42198afe53027090aa2396a88e0ba88026d14
+status: failure
+run_id: 49204829448
+
+--- tail of screenshots.log ---
+Starting a Gradle Daemon (subsequent builds will be faster)
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest --tests com.example.UiScreenshotTest
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+
+> Task :app:processDebugGoogleServices
+File google-services.json is missing.
+The Google Services Plugin cannot function without it.
+Searched locations: /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/Debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/google-services.json
+
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:processDebugNavigationResources
+> Task :app:javaPreCompileDebug
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:checkDebugAarMetadata
+> Task :app:mergeDebugAssets
+> Task :app:generateMorphyIcons
+> Task :app:extractDeepLinksDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugUnitTestManifest
+> Task :app:mergeDebugResources
+> Task :app:packageDebugResources
+> Task :app:compileDebugNavigationResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :app:kspDebugKotlin
+> Task :app:processDebugResources
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:generateDebugUnitTestConfig
+> Task :app:compileDebugKotlin
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/CalibrationCard.kt:69:46 Unresolved reference 'DEFAULT_EXPANDED_HEIGHT_DP'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/CalibrationCard.kt:223:26 Argument type mismatch: actual type is 'ClosedFloatingPointRange<Double>', but 'ClosedFloatingPointRange<Float>' was expected.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/CalibrationCard.kt:223:41 Unresolved reference 'MIN_EXPANDED_HEIGHT_DP'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/CalibrationCard.kt:223:80 Unresolved reference 'MAX_EXPANDED_HEIGHT_DP'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/SettingsCards.kt:117:9 The API of this layout is experimental and is likely to change in the future.
+
+> Task :app:compileDebugKotlin FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797218574886.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/Morphy-Source/Morphy-Source/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Kotlin compiler: UNRESOLVED_REFERENCE
+       Kotlin compiler error
+         Unresolved reference 'DEFAULT_EXPANDED_HEIGHT_DP'.
+         Location: /home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/CalibrationCard.kt line 69
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 58s
+26 actionable tasks: 26 executed
+Configuration cache entry stored.
