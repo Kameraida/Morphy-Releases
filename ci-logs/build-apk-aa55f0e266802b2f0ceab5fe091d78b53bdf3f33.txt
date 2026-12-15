@@ -1,7 +1,7 @@
 workflow: build-apk
 commit: aa55f0e266802b2f0ceab5fe091d78b53bdf3f33
 status: success
-run_id: 49607753710
+run_id: 49610192589
 
 --- tail of build.log ---
 Starting a Gradle Daemon (subsequent builds will be faster)
@@ -10,6 +10,7 @@ Calculating task graph as no cached configuration is available for tasks: assemb
 > Task :app:generateReleaseAssets UP-TO-DATE
 > Task :app:preReleaseBuild UP-TO-DATE
 > Task :app:processReleaseGoogleServices FROM-CACHE
+> Task :app:extractProguardFiles
 > Task :app:generateReleaseBuildConfig FROM-CACHE
 > Task :app:generateReleaseResources FROM-CACHE
 > Task :app:mergeReleaseJniLibFolders
@@ -17,77 +18,56 @@ Calculating task graph as no cached configuration is available for tasks: assemb
 > Task :app:javaPreCompileRelease FROM-CACHE
 > Task :app:checkReleaseDuplicateClasses
 > Task :app:mergeReleaseArtProfile
-> Task :app:createReleaseCompatibleScreenManifests
 > Task :app:checkReleaseAarMetadata
 > Task :app:mergeReleaseStartupProfile
-> Task :app:extractProguardFiles
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:validateSigningRelease
 > Task :app:mergeReleaseNativeLibs
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
 > Task :app:mergeReleaseAssets
 > Task :app:compressReleaseAssets FROM-CACHE
-> Task :app:validateSigningRelease
-> Task :app:generateMorphyIcons
-> Task :app:writeReleaseAppMetadata
-> Task :app:mapReleaseSourceSetPaths
-> Task :app:extractReleaseVersionControlInfo
-> Task :app:extractDeepLinksRelease FROM-CACHE
-> Task :app:packageReleaseResources FROM-CACHE
 
 > Task :app:stripReleaseDebugSymbols
 Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libbarhopper_v3.so, libimage_processing_util_jni.so, libmlkit_google_ocr_pipeline.so, libsurface_util_jni.so. Run with --info option to learn more.
 
 > Task :app:extractReleaseNativeSymbolTables FROM-CACHE
 > Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
-> Task :app:compileReleaseNavigationResources FROM-CACHE
-> Task :app:writeReleaseSigningConfigVersions
+> Task :app:generateMorphyIcons
+> Task :app:extractDeepLinksRelease FROM-CACHE
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:packageReleaseResources FROM-CACHE
 > Task :app:parseReleaseLocalResources FROM-CACHE
 > Task :app:generateReleaseRFile FROM-CACHE
+> Task :app:compileReleaseNavigationResources FROM-CACHE
+> Task :app:processReleaseMainManifest FROM-CACHE
+> Task :app:processReleaseManifest FROM-CACHE
+> Task :app:processReleaseManifestForPackage FROM-CACHE
 > Task :app:mergeReleaseResources FROM-CACHE
-> Task :app:kspReleaseKotlin
-> Task :app:processReleaseMainManifest
-> Task :app:processReleaseManifest
-> Task :app:processReleaseManifestForPackage
-> Task :app:processReleaseResources
-> Task :app:compileReleaseKotlin
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/IslandEventBus.kt:1007:40 Unnecessary non-null assertion (!!) on a non-null receiver of type 'IslandActivity.NotificationAlert'.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/IslandEventBus.kt:1129:47 Unnecessary non-null assertion (!!) on a non-null receiver of type 'IslandActivity.NotificationAlert'.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/IslandEventBus.kt:1351:29 Unnecessary non-null assertion (!!) on a non-null receiver of type 'IslandActivity.NotificationAlert'.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/MorphyLanguage.kt:62:61 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/service/DynamicIslandOverlayService.kt:2494:48 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DotMatrixIcons.kt:65:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:451:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:857:33 Unnecessary safe call on a non-null receiver of type 'IslandActivity.NotificationAlert'.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:6016:17 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:6018:17 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:6020:17 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:1410:8 Annotation 'androidx.camera.core.ExperimentalGetImage' is not annotated with '@RequiresOptIn'. '@OptIn' has no effect.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5398:81 Redundant call of conversion method.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/NotificationParser.kt:690:57 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/NotificationParser.kt:941:26 'static field EXTRA_LARGE_ICON: String' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/NotificationParser.kt:1025:41 'static field MODE_BACKGROUND_ACTIVITY_START_ALLOWED: Int' is deprecated. Deprecated in Java.
-w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/SystemUtils.kt:110:24 'fun unsafeCheckOpNoThrow(p0: String, p1: Int, p2: String): Int' is deprecated. Deprecated in Java.
-
+> Task :app:kspReleaseKotlin FROM-CACHE
+> Task :app:processReleaseResources FROM-CACHE
+> Task :app:compileReleaseKotlin FROM-CACHE
 > Task :app:processReleaseJavaRes
-> Task :app:mergeReleaseJavaResource
-> Task :app:compileReleaseJavaWithJavac
+> Task :app:compileReleaseJavaWithJavac FROM-CACHE
 > Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:produceReleaseComposeMapping FROM-CACHE
+> Task :app:reportReleaseComposeMappingErrors
+> Task :app:expandReleaseArtProfileWildcards FROM-CACHE
 > Task :app:generateReleaseLintVitalReportModel
-> Task :app:expandReleaseArtProfileWildcards
+> Task :app:mergeReleaseJavaResource
+> Task :app:minifyReleaseWithR8 FROM-CACHE
+> Task :app:convertShrunkResourcesToBinaryRelease FROM-CACHE
+> Task :app:optimizeReleaseResources FROM-CACHE
+> Task :app:mergeReleaseComposeMapping FROM-CACHE
+> Task :app:compileReleaseArtProfile FROM-CACHE
 > Task :app:lintVitalReportRelease
 > Task :app:lintVitalRelease
-> Task :app:produceReleaseComposeMapping
-> Task :app:reportReleaseComposeMappingErrors
-> Task :app:minifyReleaseWithR8
-> Task :app:convertShrunkResourcesToBinaryRelease
-> Task :app:optimizeReleaseResources
-> Task :app:mergeReleaseComposeMapping
-> Task :app:compileReleaseArtProfile
 > Task :app:packageRelease
 > Task :app:assembleRelease
 > Task :app:createReleaseApkListingFileRedirect
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797357181391.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797357877418.json
 
-[Incubating] Problems report is available at: file:///home/runner/work/Morphy-Source/Morphy-Source/build/reports/problems/problems-report.html
-
-BUILD SUCCESSFUL in 6m 37s
-52 actionable tasks: 39 executed, 13 from cache
+BUILD SUCCESSFUL in 26s
+52 actionable tasks: 25 executed, 27 from cache
 Configuration cache entry stored.
