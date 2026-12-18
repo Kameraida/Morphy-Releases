@@ -1,0 +1,186 @@
+workflow: ui-screenshots
+commit: aba35fb45a067eb2f8cb88f4ed5a1f6d8a8ba6ad
+status: failure
+run_id: 50254092069
+
+--- tail of screenshots.log ---
+Starting a Gradle Daemon (subsequent builds will be faster)
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest --tests com.example.UiScreenshotTest
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+
+> Task :app:processDebugGoogleServices
+File google-services.json is missing.
+The Google Services Plugin cannot function without it.
+Searched locations: /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/Debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/google-services.json
+
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:javaPreCompileDebug
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:processDebugNavigationResources
+> Task :app:checkDebugAarMetadata
+> Task :app:mergeDebugAssets
+> Task :app:generateMorphyIcons
+> Task :app:extractDeepLinksDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:packageDebugResources
+> Task :app:compileDebugNavigationResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :app:processDebugUnitTestManifest
+> Task :app:kspDebugKotlin
+> Task :app:mergeDebugResources
+> Task :app:processDebugResources
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:generateDebugUnitTestConfig
+> Task :app:compileDebugKotlin
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:1651:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:1651:43 Unresolved reference 'IslandPreferences'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:1995:45 Unresolved reference 'recordClipboardHistory'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:1996:83 Unresolved reference 'loadClipboardHistory'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2012:59 Unresolved reference 'addQuickBookmark'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2469:25 Unresolved reference 'recordingScope'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2489:25 Unresolved reference 'recordingScope'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2507:13 Unresolved reference 'recordingScope'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2947:21 Unresolved reference 'IslandPreferences'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3354:21 Unresolved reference 'IslandPreferences'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3881:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3881:43 Unresolved reference 'IslandPreferences'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3883:19 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3883:19 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3883:30 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3883:57 Unresolved reference 'loadTeleprompterScript'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3884:61 Unresolved reference 'loadTeleprompterSpeed'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3885:66 Unresolved reference 'loadTeleprompterFontSizeSp'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3892:22 Property delegate must have a 'getValue(Nothing?, KProperty0<??? (Unknown type for type parameter T)>)' method. None of the following functions is applicable:
+fun <T> State<T>.getValue(thisObj: Any?, property: KProperty<*>): T
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3892:25 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3892:25 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3895:21 Unresolved reference 'saveTeleprompterScript'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3899:25 Unresolved reference 'saveTeleprompterScript'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3978:37 Unresolved reference 'saveTeleprompterScript'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:3997:35 Cannot infer type for value parameter 'next'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4010:35 Cannot infer type for value parameter 'innerTextField'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4012:25 @Composable invocations can only happen from the context of a @Composable function
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4025:21 Unresolved reference 'innerTextField'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4041:33 Unresolved reference 'saveTeleprompterSpeed'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4045:37 Unresolved reference 'saveTeleprompterSpeed'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4055:33 Unresolved reference 'saveTeleprompterFontSizeSp'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4059:37 Unresolved reference 'saveTeleprompterFontSizeSp'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4073:33 Unresolved reference 'saveTeleprompterScript'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4074:33 Unresolved reference 'saveTeleprompterSpeed'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4075:33 Unresolved reference 'saveTeleprompterFontSizeSp'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4157:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4157:43 Unresolved reference 'IslandPreferences'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4159:18 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4159:41 Unresolved reference 'loadTeleprompterScript'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4166:61 Unresolved reference 'loadTeleprompterSpeed'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4167:22 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4167:45 Unresolved reference 'loadTeleprompterFontSizeSp'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4322:33 Unresolved reference 'saveTeleprompterSpeed'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:4326:33 Unresolved reference 'saveTeleprompterSpeed'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5263:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5263:43 Unresolved reference 'IslandPreferences'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5292:43 Unresolved reference 'recordClipboardHistory'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5295:67 Unresolved reference 'loadClipboardHistory'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5297:61 Unresolved reference 'loadQuickBookmarks'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5325:35 Unresolved reference 'recordClipboardHistory'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5589:67 Unresolved reference 'addQuickBookmark'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5681:63 Unresolved reference 'addQuickBookmark'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5769:63 Unresolved reference 'addQuickBookmark'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5897:63 Unresolved reference 'deleteQuickBookmark'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5982:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5982:43 Unresolved reference 'IslandPreferences'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5984:18 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5984:18 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5984:29 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:5984:56 Unresolved reference 'loadTodoItems'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6013:21 Unresolved reference 'saveTodoItems'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6052:38 Unresolved reference 'loadTodoItems'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6054:27 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6055:24 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6059:30 Cannot infer type for value parameter 'item'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6060:30 Unresolved reference 'id'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6061:30 Cannot infer type for type parameter 'K'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6061:30 Cannot infer type for type parameter 'V'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6061:30 This declaration needs opt-in. Its usage must be marked with '@kotlin.ExperimentalStdlibApi' or '@OptIn(kotlin.ExperimentalStdlibApi::class)'
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6061:35 No parameter with name 'reminderAcknowledged' found.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6069:29 Unresolved reference 'saveTodoItems'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6070:83 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6372:23 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6372:56 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6373:24 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6374:23 Cannot infer type for value parameter 'item'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6375:28 Unresolved reference 'dueTimestampMillis'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6376:19 Unresolved reference 'isCompleted'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6376:53 Unresolved reference 'compareTo' on receiver of type 'Any'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6379:25 Cannot infer type for type parameter 'T'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6382:51 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6382:51 Comparison of incompatible enums 'CharCategory' and 'TodoCategory' is always unsuccessful.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6383:51 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6383:51 Comparison of incompatible enums 'CharCategory' and 'TodoCategory' is always unsuccessful.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6421:34 'operator' modifier is required on 'fun <T> Comparable<T>.compareTo(other: T): Int'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7205:41 Cannot infer type for value parameter 'item'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7206:36 Unresolved reference 'dueTimestampMillis'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7207:43 Unresolved reference 'isCompleted'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7207:77 Unresolved reference 'compareTo' on receiver of type 'Any'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7208:21 @Composable invocations can only happen from the context of a @Composable function
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7228:45 Unresolved reference 'isCompleted'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7234:45 Unresolved reference 'isCompleted'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7247:52 Cannot infer type for type parameter 'K'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7247:52 Cannot infer type for type parameter 'V'. Specify it explicitly.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7247:52 This declaration needs opt-in. Its usage must be marked with '@kotlin.ExperimentalStdlibApi' or '@OptIn(kotlin.ExperimentalStdlibApi::class)'
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7247:57 No parameter with name 'isCompleted' found.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7247:77 Unresolved reference 'isCompleted'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7249:53 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7249:67 Unresolved reference 'id'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7249:84 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7251:45 Unresolved reference 'isCompleted'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7252:90 Unresolved reference 'id'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7253:52 Unresolved reference 'hasReminder'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7254:84 Argument type mismatch: actual type is 'Map.Entry<uninferred ??? (Unknown type for type parameter K), uninferred ??? (Unknown type for type parameter V)>', but 'TodoItem' was expected.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7260:45 Unresolved reference 'title'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7264:42 Unresolved reference 'isCompleted'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7271:59 Unresolved reference 'isCompleted'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7284:58 Unresolved reference 'label' on receiver of type 'CharCategory'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7303:42 Unresolved reference 'hasReminder'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7303:62 Unresolved reference 'reminderOffsetMinutes'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7306:54 Unresolved reference 'reminderOffsetMinutes'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7307:54 Unresolved reference 'reminderOffsetMinutes'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7331:42 Unresolved reference 'hasReminder'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7344:62 Argument type mismatch: actual type is 'Any', but 'Long' was expected.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7368:83 Unresolved reference 'id'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7369:66 Unresolved reference 'it'.
+e: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:7369:80 Unresolved reference 'id'.
+
+> Task :app:compileDebugKotlin FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797581378233.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/Morphy-Source/Morphy-Source/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Kotlin compiler: CANNOT_INFER_PARAMETER_TYPE
+       Kotlin compiler error
+         Cannot infer type for type parameter 'T'. Specify it explicitly.
+         Location: /home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt line 1651
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1m 14s
+26 actionable tasks: 26 executed
+Configuration cache entry stored.
