@@ -1,0 +1,95 @@
+workflow: ui-screenshots
+commit: 3d8688619b458f2b53c90cf8654e7d68e3616335
+status: failure
+run_id: 50287246103
+
+--- tail of screenshots.log ---
+Starting a Gradle Daemon (subsequent builds will be faster)
+Calculating task graph as no cached configuration is available for tasks: :app:testDebugUnitTest --tests com.example.UiScreenshotTest
+> Task :app:preBuild UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+
+> Task :app:processDebugGoogleServices
+File google-services.json is missing.
+The Google Services Plugin cannot function without it.
+Searched locations: /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/src/Debug/google-services.json, /home/runner/work/Morphy-Source/Morphy-Source/app/google-services.json
+
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:javaPreCompileDebug
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:processDebugNavigationResources
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:checkDebugAarMetadata
+> Task :app:mergeDebugAssets
+> Task :app:generateMorphyIcons
+> Task :app:extractDeepLinksDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:packageDebugResources
+> Task :app:compileDebugNavigationResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :app:processDebugUnitTestManifest
+> Task :app:kspDebugKotlin
+> Task :app:mergeDebugResources
+> Task :app:processDebugResources
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:generateDebugUnitTestConfig
+> Task :app:compileDebugKotlin
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/IslandEventBus.kt:1120:40 Unnecessary non-null assertion (!!) on a non-null receiver of type 'IslandActivity.NotificationAlert'.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/IslandEventBus.kt:1242:47 Unnecessary non-null assertion (!!) on a non-null receiver of type 'IslandActivity.NotificationAlert'.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/IslandEventBus.kt:1464:29 Unnecessary non-null assertion (!!) on a non-null receiver of type 'IslandActivity.NotificationAlert'.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/IslandPreferences.kt:1262:64 Java type mismatch: inferred type is 'Nothing?', but 'String' was expected.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/data/MorphyLanguage.kt:62:61 'constructor(p0: String!, p1: String!): Locale' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/service/DynamicIslandOverlayService.kt:2757:48 'static field SOFT_INPUT_ADJUST_RESIZE: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DotMatrixIcons.kt:68:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:549:13 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:992:37 Unnecessary safe call on a non-null receiver of type 'IslandActivity.NotificationAlert'.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:6513:17 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:6515:17 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/DynamicIslandPill.kt:6517:17 'fun quadraticBezierTo(x1: Float, y1: Float, x2: Float, y2: Float): Unit' is deprecated. Use quadraticTo() for consistency with cubicTo().
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:1641:8 Annotation 'androidx.camera.core.ExperimentalGetImage' is not annotated with '@RequiresOptIn'. '@OptIn' has no effect.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:2188:9 Unnecessary safe call on a non-null receiver of type 'File'.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/ui/components/ExpandedAdvancedModules.kt:6522:81 Redundant call of conversion method.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/NotificationParser.kt:690:57 'fun get(p0: String!): Any?' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/NotificationParser.kt:941:26 'static field EXTRA_LARGE_ICON: String' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/NotificationParser.kt:1025:41 'static field MODE_BACKGROUND_ACTIVITY_START_ALLOWED: Int' is deprecated. Deprecated in Java.
+w: file:///home/runner/work/Morphy-Source/Morphy-Source/app/src/main/java/com/example/util/SystemUtils.kt:110:24 'fun unsafeCheckOpNoThrow(p0: String, p1: Int, p2: String): Int' is deprecated. Deprecated in Java.
+
+> Task :app:processDebugJavaRes
+> Task :app:compileDebugJavaWithJavac
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processDebugUnitTestJavaRes
+> Task :app:testDebugUnitTest
+
+UiScreenshotTest > auditLogicAssertions FAILED
+    java.lang.AssertionError at UiScreenshotTest.kt:1776
+
+71 tests completed, 1 failed
+
+> Task :app:testDebugUnitTest FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1797593873990.json
+
+[Incubating] Problems report is available at: file:///home/runner/work/Morphy-Source/Morphy-Source/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:testDebugUnitTest'.
+> There were failing tests. See the report at: file:///home/runner/work/Morphy-Source/Morphy-Source/app/build/reports/tests/testDebugUnitTest/index.html
+
+* Try:
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 3m 6s
+34 actionable tasks: 34 executed
+Configuration cache entry stored.
